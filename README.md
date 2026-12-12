@@ -2,6 +2,15 @@
 
 An iOS 17+ SwiftUI player built on AVPlayer. The host owns the player, queue, audio session and playback lifetime.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="21%"><img src="Screenshots/player-portrait.jpg" alt="Portrait video library and download controls" width="100%"></td>
+    <td width="79%"><img src="Screenshots/player-landscape.jpg" alt="Landscape video playback controls" width="100%"></td>
+  </tr>
+</table>
+
 ## Installation
 
 Add https://github.com/sunpark20/SwiftVideoPlayer.git to Xcode's package dependencies and select the SwiftVideoPlayer library.
